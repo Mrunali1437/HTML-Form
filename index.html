@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>Contact Us</h2>
+
+        <form>
+            <label>Full Name:</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email:</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Gender:</label>
+            <div class="radio-group">
+                <input type="radio" name="gender" required> Male
+                <input type="radio" name="gender"> Female
+            </div>
+
+            <label>City:</label>
+            <select required>
+                <option value="">Select City</option>
+                <option>Mumbai</option>
+                <option>Pune</option>
+                <option>Delhi</option>
+            </select>
+
+            <label>Skills:</label>
+            <div>
+                <input type="checkbox"> HTML
+                <input type="checkbox"> CSS
+                <input type="checkbox"> JavaScript
+            </div>
+
+            <label>Message:</label>
+            <textarea rows="4" placeholder="Write your message..." required></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</body>
+</html>
